@@ -26,3 +26,4 @@ if __name__ == "__main__":
     main()
 
 # Revisi: detail 4 a.m. dan lilin dipilih karena keduanya menandakan ritual harian yang sama selama 40 tahun — pagi buta dan mengenang istri.
+# Revisi 2: kata 'still warm' dipertahankan karena menjadi penutup emosional cerita — sarapan hangat pertama setelah 40 tahun.
